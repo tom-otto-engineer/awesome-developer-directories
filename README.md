@@ -61,6 +61,7 @@
 * [TechDirectory](https://techdirectory.io) – General tech directory with broad SaaS, AI, and developer-tool coverage.
 * [DevHunt](https://devhunt.org) – Product Hunt alternative focused on developer tools. GitHub-authenticated voting.
 * [JSFiddle](https://jsfiddle.net) – Developer-focused directory and launch channel. Free to submit.
+* [Altworthy](https://altworthy.com/submit) – Submit developer tools outside Big Tech for free after verifying the product domain.
 
 ---
 
